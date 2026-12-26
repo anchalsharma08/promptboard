@@ -1,0 +1,5 @@
+{
+  "type": "LineChart",
+  "title": "Signups per week",
+  "query": { "agg": "count", "bucket": "week" }
+}
